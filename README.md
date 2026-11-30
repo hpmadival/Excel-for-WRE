@@ -57,14 +57,15 @@ The data are stored inside each workbook. Sources and licences are listed in [da
 
 ## The course series
 
-Four free, A-to-Z courses for Water Resources Engineering and Hydrology students, all on real data:
+Five free, A-to-Z courses for Water Resources Engineering and Hydrology students, all on real data:
 
 | Repository | Course | Runs in |
 |---|---|---|
 | [Excel-for-WRE](https://github.com/hpmadival/Excel-for-WRE) | Microsoft Excel for hydrology (12 workbooks) | Excel |
 | [python-ML-WRE](https://github.com/hpmadival/python-ML-WRE) | Python and Machine Learning for hydrology (14 notebooks) | Google Colab |
+| [Statistics-for-WRE](https://github.com/hpmadival/Statistics-for-WRE) | Statistics for hydrology, explained and applied in Python (14 notebooks) | Google Colab |
 | [GEE-for-WRE](https://github.com/hpmadival/GEE-for-WRE) | JavaScript for Google Earth Engine (16 scripts) | Earth Engine Code Editor |
-| [Publication-Figures-for-WRE](https://github.com/hpmadival/Publication-Figures-for-WRE) | Publication-ready charts, plots and maps (Colab notebooks) | Google Colab |
+| [Publication-Figures-for-WRE](https://github.com/hpmadival/Publication-Figures-for-WRE) | Publication-ready charts, plots and maps (14 notebooks) | Google Colab |
 
 ## Author
 
