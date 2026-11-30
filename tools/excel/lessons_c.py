@@ -461,7 +461,7 @@ def lesson12():
             "Do not type in the grey columns D to I: they are formulas. There is room for 20 years (7 305 days).",
             "Open Summary: data quality checks first, then the signatures, the water-year table and the charts.",
             "CAMELS-IND: streamflow is in m³/s and rainfall in mm/day (from IMD); copy one catchment's columns in.",
-            "IMD gridded rainfall for a catchment can be made with the imdlib Python package (python-ML-WRE course, Lesson 13) or exported from Earth Engine (GEE-for-WRE course, Lesson 14)."],
+            "IMD gridded rainfall for a catchment can be made with the imdlib Python package (Python-ML-for-WRE course, Lesson 13) or exported from Earth Engine (GEE-for-WRE course, Lesson 14)."],
            "The example is the Falling River, Virginia (CAMELS, 2000 to 2002). Replace it with your own data.")
     ws = wb.create_sheet("Settings")
     widths(ws, {"A": 3, "B": 38, "C": 30, "D": 60})

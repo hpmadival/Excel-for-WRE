@@ -39,7 +39,7 @@ Google Sheets and LibreOffice open them too, but Solver (Lesson 9), Tables, Slic
 ## How the three courses fit together
 
 - **Excel** (this course): see every step of a calculation, cell by cell. Best for learning a method and for small data.
-- **Python** ([python-ML-WRE](https://github.com/hpmadival/python-ML-WRE)): the same methods for many catchments and long records, plus machine learning.
+- **Python** ([Python-ML-for-WRE](https://github.com/hpmadival/Python-ML-for-WRE)): the same methods for many catchments and long records, plus machine learning.
 - **Google Earth Engine** ([GEE-for-WRE](https://github.com/hpmadival/GEE-for-WRE)): get rainfall, land cover, ET and catchment attributes from satellites; export them as CSV files for Excel or Python.
 
 Many lessons match on purpose. For example, Excel Lesson 5 and Python Lesson 5 compute the same baseflow index and recession curve, and Excel Lesson 9 is the same bucket model as Python Lesson 7, giving identical results.
@@ -62,7 +62,7 @@ Five free, A-to-Z courses for Water Resources Engineering and Hydrology students
 | Repository | Course | Runs in |
 |---|---|---|
 | [Excel-for-WRE](https://github.com/hpmadival/Excel-for-WRE) | Microsoft Excel for hydrology (12 workbooks) | Excel |
-| [python-ML-WRE](https://github.com/hpmadival/python-ML-WRE) | Python and Machine Learning for hydrology (14 notebooks) | Google Colab |
+| [Python-ML-for-WRE](https://github.com/hpmadival/Python-ML-for-WRE) | Python and Machine Learning for hydrology (14 notebooks) | Google Colab |
 | [Statistics-for-WRE](https://github.com/hpmadival/Statistics-for-WRE) | Statistics for hydrology, explained and applied in Python (14 notebooks) | Google Colab |
 | [GEE-for-WRE](https://github.com/hpmadival/GEE-for-WRE) | JavaScript for Google Earth Engine (16 scripts) | Earth Engine Code Editor |
 | [Publication-Figures-for-WRE](https://github.com/hpmadival/Publication-Figures-for-WRE) | Publication-ready charts, plots and maps (14 notebooks) | Google Colab |
